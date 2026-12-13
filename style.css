@@ -951,6 +951,8 @@ body::after {
     }
 
 }
+
+
 /* =========================================
    DETALLE LATERAL MIKU
 ========================================= */
@@ -958,7 +960,7 @@ body::after {
 .miku-side {
     position: fixed;
     top: 78px;
-    right: 22px;
+    right: 18px;
     z-index: 50;
     pointer-events: none;
     transform-origin: top center;
@@ -967,9 +969,9 @@ body::after {
 
 .miku-side-img {
     display: block;
-    width: 115px;
+    width: 88px;
     height: auto;
-    filter: drop-shadow(0 12px 24px rgba(82, 229, 220, 0.22));
+    filter: drop-shadow(0 10px 20px rgba(82, 229, 220, 0.22));
 }
 
 @keyframes mikuBalanceo {
@@ -984,17 +986,24 @@ body::after {
 @media (max-width: 950px) {
     .miku-side {
         top: 74px;
-        right: 12px;
+        right: 10px;
     }
 
     .miku-side-img {
-        width: 82px;
+        width: 64px;
     }
 }
 
 @media (max-width: 650px) {
     .miku-side {
-        display: none;
+        display: block;
+        top: 68px;
+        right: 6px;
+    }
+
+    .miku-side-img {
+        width: 46px;
+        opacity: 0.92;
     }
 }
 

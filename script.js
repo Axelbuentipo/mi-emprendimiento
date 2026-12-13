@@ -124,3 +124,23 @@ modalContacto.addEventListener("click", function() {
     });
 
 });
+// ==================================
+// 0. MENÚ MÓVIL (3 LÍNEAS)
+// ==================================
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", function() {
+        const estaAbierto = navLinks.classList.toggle("active");
+        menuToggle.setAttribute("aria-expanded", estaAbierto ? "true" : "false");
+    });
+
+    navLinks.querySelectorAll("a").forEach(function(enlace) {
+        enlace.addEventListener("click", function() {
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
